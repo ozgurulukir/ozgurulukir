@@ -10,8 +10,6 @@ Developer focused on developer tools, CLI tools, and AI agent workflows.
 
 ## Favourite languages.
 
-Go · Zig · Crystal · Ruby · JavaScript 
-
 [![Go](https://img.shields.io/badge/Go-00ADD6?logo=go&logoColor=white)](https://go.dev)
 [![Zig](https://img.shields.io/badge/Zig-F7A41D?logo=zig&logoColor=black)](https://ziglang.org)
 [![Crystal](https://img.shields.io/badge/Crystal-000000?logo=crystal&logoColor=white)](https://crystal-lang.org)
